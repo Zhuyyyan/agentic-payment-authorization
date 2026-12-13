@@ -1,0 +1,1268 @@
+{
+  "excluded_seed_or_literal_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    35,
+    40,
+    42,
+    45,
+    48,
+    50,
+    60,
+    70,
+    75,
+    90,
+    99,
+    100,
+    110,
+    120,
+    150,
+    177,
+    180,
+    200,
+    260,
+    270,
+    280,
+    295,
+    297,
+    360,
+    405,
+    440,
+    475,
+    500,
+    580,
+    700,
+    720,
+    770,
+    850,
+    1000,
+    1024,
+    1160,
+    1500,
+    2000,
+    8693,
+    8785,
+    9000,
+    9100,
+    9396,
+    9421,
+    9449,
+    9700,
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    12345,
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010,
+    20011,
+    20012,
+    20013,
+    20014,
+    20015,
+    20016,
+    20017,
+    20018,
+    20019,
+    20020,
+    20021,
+    20022,
+    20023,
+    20024,
+    20025,
+    20026,
+    20027,
+    20028,
+    20029,
+    20030,
+    30000,
+    100000,
+    100001,
+    20261124
+  ],
+  "csv_evidence": [
+    {
+      "path": "experiment_manifest.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\experiment_manifest.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\dgp_sensitivity.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\groups.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\robust_manifest.csv",
+      "columns": [
+        "seed",
+        "calibration_seed"
+      ],
+      "seeds": [
+        9100,
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\robust_test.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\tamper_subset.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\thresholds.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "tmp\\github-review-1f1dd5b\\outputs\\tables\\weights.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\tables\\dgp_sensitivity.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "outputs\\tables\\groups.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\tables\\per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\tables\\robust_manifest.csv",
+      "columns": [
+        "seed",
+        "calibration_seed"
+      ],
+      "seeds": [
+        9100,
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "outputs\\tables\\robust_test.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "outputs\\tables\\tamper_subset.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\tables\\thresholds.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\tables\\weights.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\experiment_manifest.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\experiment_manifest.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\tables\\dgp_sensitivity.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\tables\\groups.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\tables\\per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\tables\\thresholds.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232500_ecommerce_4398c428\\tables\\weights.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\tables\\dgp_sensitivity.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\tables\\groups.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\tables\\per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\tables\\thresholds.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\runs\\20261209_232416_ecommerce_db507cf8\\tables\\weights.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\reviews\\matched_uaer_20261210_101337_23c95f21\\heldout_efficiency_curve.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        1
+      ]
+    },
+    {
+      "path": "outputs\\reviews\\matched_uaer_20261210_101337_23c95f21\\heldout_thresholds_per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\reviews\\matched_uaer_20261210_101337_23c95f21\\selected_decisions.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs\\reviews\\matched_uaer_20261210_101337_23c95f21\\selected_heldout_per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\experiment_manifest.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\dgp_sensitivity.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\groups.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\per_seed.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\robust_manifest.csv",
+      "columns": [
+        "seed",
+        "calibration_seed"
+      ],
+      "seeds": [
+        9100,
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\robust_test.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009,
+        20010,
+        20011,
+        20012,
+        20013,
+        20014,
+        20015,
+        20016,
+        20017,
+        20018,
+        20019,
+        20020,
+        20021,
+        20022,
+        20023,
+        20024,
+        20025,
+        20026,
+        20027,
+        20028,
+        20029
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\tamper_subset.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\thresholds.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "backups\\20261209_232108_before_ecommerce\\outputs\\tables\\weights.csv",
+      "columns": [
+        "seed"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "explicit_historical_ranges": [
+    "0-29",
+    "9000",
+    "9100",
+    "10000-10004",
+    "20000-20029"
+  ],
+  "prospective_seed_count": 60,
+  "unique": true,
+  "disjoint": true,
+  "exact_value_search_no_prior_match": true,
+  "new_orders_generated": 0,
+  "scope": "Current workspace and backups; no claim about unrecorded external use"
+}

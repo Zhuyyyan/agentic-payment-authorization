@@ -1,0 +1,7 @@
+{
+  "command": "python -X utf8 -B supplemental_analysis/h3_h4_v1/postprocess.py self-test",
+  "exit": 0,
+  "seconds": 0.45,
+  "output": "h34.log",
+  "sha256": "95f03b106876ffb8420dce97bb53401a63d9dee033da8451ed004e45d686328f"
+}

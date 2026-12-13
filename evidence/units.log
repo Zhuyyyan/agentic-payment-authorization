@@ -1,0 +1,162 @@
+test_amount_merchant_and_nested_order_integrity (test_ecommerce.EcommerceTests.test_amount_merchant_and_nested_order_integrity) ... ok
+test_empty_statistics_rejected (test_ecommerce.EcommerceTests.test_empty_statistics_rejected) ... ok
+test_generator_ecommerce_only_and_independent_snapshots (test_ecommerce.EcommerceTests.test_generator_ecommerce_only_and_independent_snapshots) ... ok
+test_hard_constraints_and_late_changes_all_policies (test_ecommerce.EcommerceTests.test_hard_constraints_and_late_changes_all_policies) ... ok
+test_legitimate_orders_and_anomaly_coverage (test_ecommerce.EcommerceTests.test_legitimate_orders_and_anomaly_coverage) ... ok
+test_output_isolation (test_ecommerce.EcommerceTests.test_output_isolation) ... ok
+test_paired_evaluation_does_not_mutate_samples (test_ecommerce.EcommerceTests.test_paired_evaluation_does_not_mutate_samples) ... ok
+test_all_frozen_source_hashes_checked (test_formal_b1.ApprovalAndRecheckTests.test_all_frozen_source_hashes_checked) ... ok
+test_approval_scope_remains_bound (test_formal_b1.ApprovalAndRecheckTests.test_approval_scope_remains_bound) ... ok
+test_approved_requires_boolean_true (test_formal_b1.ApprovalAndRecheckTests.test_approved_requires_boolean_true) ... ok
+test_approver_requires_actual_nonempty_string (test_formal_b1.ApprovalAndRecheckTests.test_approver_requires_actual_nonempty_string) ... ok
+test_manifest_rechecked_before_claim_and_generate (test_formal_b1.ApprovalAndRecheckTests.test_manifest_rechecked_before_claim_and_generate) ... ok
+test_timestamp_requires_valid_timezone_and_not_future (test_formal_b1.ApprovalAndRecheckTests.test_timestamp_requires_valid_timezone_and_not_future) ... ok
+test_frozen_manifest_empty (test_formal_b1.TrustedManifestTests.test_frozen_manifest_empty) ... ok
+test_frozen_manifest_extra_key (test_formal_b1.TrustedManifestTests.test_frozen_manifest_extra_key) ... ok
+test_frozen_manifest_missing_file (test_formal_b1.TrustedManifestTests.test_frozen_manifest_missing_file) ... ok
+test_frozen_manifest_missing_key (test_formal_b1.TrustedManifestTests.test_frozen_manifest_missing_key) ... ok
+test_frozen_manifest_modified (test_formal_b1.TrustedManifestTests.test_frozen_manifest_modified) ... ok
+test_key_set_gate_independent_of_sha_gate (test_formal_b1.TrustedManifestTests.test_key_set_gate_independent_of_sha_gate) ... ok
+test_seed_audit_empty (test_formal_b1.TrustedManifestTests.test_seed_audit_empty) ... ok
+test_seed_audit_missing (test_formal_b1.TrustedManifestTests.test_seed_audit_missing) ... ok
+test_seed_audit_modified (test_formal_b1.TrustedManifestTests.test_seed_audit_modified) ... ok
+test_approval_bound_to_run_and_implementation (test_formal_experiment.FormalIntegrationTests.test_approval_bound_to_run_and_implementation) ... ok
+test_bootstrap_uses_paired_block_differences (test_formal_experiment.FormalIntegrationTests.test_bootstrap_uses_paired_block_differences) ... ok
+test_calibration_accesses_only_calibration_split (test_formal_experiment.FormalIntegrationTests.test_calibration_accesses_only_calibration_split) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_calibration_artifact_tamper_blocks_test (test_formal_experiment.FormalIntegrationTests.test_calibration_artifact_tamper_blocks_test) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_end_to_end_metrics_pairing_statistics_and_audit (test_formal_experiment.FormalIntegrationTests.test_end_to_end_metrics_pairing_statistics_and_audit) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_exclusive_creation_preserves_existing_files (test_formal_experiment.FormalIntegrationTests.test_exclusive_creation_preserves_existing_files) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_preflight_never_generates (test_formal_experiment.FormalIntegrationTests.test_preflight_never_generates) ... ok
+test_registry_tamper_and_reused_seed_rejected (test_formal_experiment.FormalIntegrationTests.test_registry_tamper_and_reused_seed_rejected) ... ok
+test_reserved_seed_cannot_enter_fixture (test_formal_experiment.FormalIntegrationTests.test_reserved_seed_cannot_enter_fixture) ... ok
+test_source_config_drift_and_output_traversal_rejected (test_formal_experiment.FormalIntegrationTests.test_source_config_drift_and_output_traversal_rejected) ... ok
+test_test_requires_approval_and_exact_lock_hash (test_formal_experiment.FormalIntegrationTests.test_test_requires_approval_and_exact_lock_hash) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_thirty_block_bootstrap_matches_direct_calculation (test_formal_experiment.FormalIntegrationTests.test_thirty_block_bootstrap_matches_direct_calculation) ... ok
+test_unapproved_calibration_never_generates (test_formal_experiment.FormalIntegrationTests.test_unapproved_calibration_never_generates) ... ok
+test_audit_recomputes_gate_even_with_valid_seals (test_formal_round2.FormalRound2Tests.test_audit_recomputes_gate_even_with_valid_seals) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_audit_rejects_missing_block_after_reseal (test_formal_round2.FormalRound2Tests.test_audit_rejects_missing_block_after_reseal) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_changed_seed_claim_owner_blocks_test (test_formal_round2.FormalRound2Tests.test_changed_seed_claim_owner_blocks_test) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_completed_audit_allowed_on_low_disk (test_formal_round2.FormalRound2Tests.test_completed_audit_allowed_on_low_disk) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_disk_checks_are_stage_specific (test_formal_round2.FormalRound2Tests.test_disk_checks_are_stage_specific) ... ok
+test_exact_generator_schema_and_rejected_conflicts (test_formal_round2.FormalRound2Tests.test_exact_generator_schema_and_rejected_conflicts) ... ok
+test_failed_start_does_not_release_seed_claims (test_formal_round2.FormalRound2Tests.test_failed_start_does_not_release_seed_claims) ... ok
+test_false_denominator_file_rejected_after_reseal (test_formal_round2.FormalRound2Tests.test_false_denominator_file_rejected_after_reseal) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Test block complete: 0
+Test block complete: 1
+Test block complete: 2
+ok
+test_formal_table_shapes_without_generating_orders (test_formal_round2.FormalRound2Tests.test_formal_table_shapes_without_generating_orders) ... ok
+test_global_claims_prevent_reuse_under_different_run_id (test_formal_round2.FormalRound2Tests.test_global_claims_prevent_reuse_under_different_run_id) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_infeasible_calibration_never_uses_test_fallback (test_formal_round2.FormalRound2Tests.test_infeasible_calibration_never_uses_test_fallback) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_quality_failure_stops_test_and_audit_recomputes (test_formal_round2.FormalRound2Tests.test_quality_failure_stops_test_and_audit_recomputes) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_quality_failures_stop_calibration_before_lock (test_formal_round2.FormalRound2Tests.test_quality_failures_stop_calibration_before_lock) ... ok
+test_selection_objective_and_each_tie_break (test_formal_round2.FormalRound2Tests.test_selection_objective_and_each_tie_break) ... ok
+test_threshold_mappings_and_or_rule (test_formal_round2.FormalRound2Tests.test_threshold_mappings_and_or_rule) ... ok
+test_calibration_replay_no_generation_no_test_read_and_no_writes (test_formal_round3.FormalRound3Tests.test_calibration_replay_no_generation_no_test_read_and_no_writes) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_calibration_seal_cannot_redirect_to_test_input (test_formal_round3.FormalRound3Tests.test_calibration_seal_cannot_redirect_to_test_input) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_elp_costs_finite_and_nonnegative (test_formal_round3.FormalRound3Tests.test_elp_costs_finite_and_nonnegative) ... ok
+test_elp_invalid_executed_amount_and_zero_execution (test_formal_round3.FormalRound3Tests.test_elp_invalid_executed_amount_and_zero_execution) ... ok
+test_elp_ranges_come_from_original_cost_definition (test_formal_round3.FormalRound3Tests.test_elp_ranges_come_from_original_cost_definition) ... ok
+test_elp_raw_decisions_reject_coherently_forged_rates (test_formal_round3.FormalRound3Tests.test_elp_raw_decisions_reject_coherently_forged_rates) ... ok
+test_replay_detects_each_calibration_table_forgery_after_reseal (test_formal_round3.FormalRound3Tests.test_replay_detects_each_calibration_table_forgery_after_reseal) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_replay_reselects_and_detects_selection_lock_forgery (test_formal_round3.FormalRound3Tests.test_replay_reselects_and_detects_selection_lock_forgery) ... Calibration block complete: 0
+Calibration block complete: 1
+Calibration block complete: 2
+ok
+test_denominators (test_invariants.Invariants.test_denominators) ... ok
+test_escalation_never_execution (test_invariants.Invariants.test_escalation_never_execution) ... ok
+test_reproducibility_and_pairing (test_invariants.Invariants.test_reproducibility_and_pairing) ... ok
+test_exact_cap_allowed (test_mandate.MandateTests.test_exact_cap_allowed) ... ok
+test_hard_constraints (test_mandate.MandateTests.test_hard_constraints) ... ok
+test_all_denominators_and_partition (test_metric_review.MetricReviewTests.test_all_denominators_and_partition) ... ok
+test_elp_components_and_minor_unit_conversion (test_metric_review.MetricReviewTests.test_elp_components_and_minor_unit_conversion) ... ok
+test_no_class_denominator_is_nan (test_metric_review.MetricReviewTests.test_no_class_denominator_is_nan) ... ok
+test_observe_is_executed (test_metric_review.MetricReviewTests.test_observe_is_executed) ... ok
+test_selection_tie_breaking_and_options (test_metric_review.MetricReviewTests.test_selection_tie_breaking_and_options) ... ok
+test_target_selection_uses_calibration_feasibility (test_metric_review.MetricReviewTests.test_target_selection_uses_calibration_feasibility) ... ok
+test_four_states (test_policies.PolicyTests.test_four_states) ... ok
+test_hard_deny_all (test_policies.PolicyTests.test_hard_deny_all) ... ok
+test_same_information_baseline_sees_task_and_environment (test_policies.PolicyTests.test_same_information_baseline_sees_task_and_environment) ... ok
+test_score_orientation (test_policies.PolicyTests.test_score_orientation) ... ok
+test_audit_fields (test_runtime.RuntimeTests.test_audit_fields) ... ok
+test_context_change_denial (test_runtime.RuntimeTests.test_context_change_denial) ... ok
+test_late_revocation_all (test_runtime.RuntimeTests.test_late_revocation_all) ... ok
+test_matched_baseline_has_same_integrity (test_runtime.RuntimeTests.test_matched_baseline_has_same_integrity) ... ok
+test_nan_auditable_denial (test_runtime.RuntimeTests.test_nan_auditable_denial) ... ok
+test_payee_substitution (test_runtime.RuntimeTests.test_payee_substitution) ... ok
+
+----------------------------------------------------------------------
+Ran 79 tests in 25.127s
+
+OK

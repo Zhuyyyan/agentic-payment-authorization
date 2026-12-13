@@ -1,0 +1,7 @@
+{
+  "command": "python -X utf8 -B verify.py smoke",
+  "exit": 0,
+  "seconds": 0.983,
+  "output": "smoke.log",
+  "sha256": "dce6c56227784c73e98a1fb2ba9e47653a16e53a737e11c910360ce2028c02c9"
+}

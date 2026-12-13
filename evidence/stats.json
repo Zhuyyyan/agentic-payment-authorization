@@ -1,0 +1,7 @@
+{
+  "command": "python -X utf8 -B verify.py stats",
+  "exit": 0,
+  "seconds": 1.458,
+  "output": "stats.log",
+  "sha256": "9fdf6309e66cefa1f2604f9978c2f07b605bd2a30e1be5bceacef4bc27a6dedc"
+}

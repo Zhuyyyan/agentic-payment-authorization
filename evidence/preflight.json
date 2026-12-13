@@ -1,0 +1,7 @@
+{
+  "command": "python -X utf8 -B -m src.simulation.formal_experiment preflight --plan planning/formal_ecommerce_v1_20261210/formal_plan.json",
+  "exit": 0,
+  "seconds": 0.938,
+  "output": "preflight.log",
+  "sha256": "6a3947657c16341990c6e0a464ed76f2c52dfbe10306742a140872513c1bde11"
+}

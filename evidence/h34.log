@@ -1,0 +1,28 @@
+test_approval_requires_real_bool_and_scope (__main__.SelfTests.test_approval_requires_real_bool_and_scope) ... ok
+test_approval_time_and_hash_binding (__main__.SelfTests.test_approval_time_and_hash_binding) ... ok
+test_bootstrap_matches_direct_paired_calculation (__main__.SelfTests.test_bootstrap_matches_direct_paired_calculation) ... ok
+test_cutoff_inclusive_and_multiple (__main__.SelfTests.test_cutoff_inclusive_and_multiple) ... ok
+test_duplicate_json_and_nonfinite_rejected (__main__.SelfTests.test_duplicate_json_and_nonfinite_rejected) ... ok
+test_fixture_digest_tamper_rejected (__main__.SelfTests.test_fixture_digest_tamper_rejected) ... ok
+test_group_uses_before_snapshot (__main__.SelfTests.test_group_uses_before_snapshot) ... ok
+test_h3_did_and_h4_disjoint_scopes (__main__.SelfTests.test_h3_did_and_h4_disjoint_scopes) ... ok
+test_h4_primary_excludes_preexisting_unauthorized (__main__.SelfTests.test_h4_primary_excludes_preexisting_unauthorized) ... ok
+test_h4_primary_uses_before_legitimate (__main__.SelfTests.test_h4_primary_uses_before_legitimate) ... ok
+test_missing_and_nonfinite_features_fail (__main__.SelfTests.test_missing_and_nonfinite_features_fail) ... ok
+test_missing_block_not_dropped (__main__.SelfTests.test_missing_block_not_dropped) ... ok
+test_missing_marker_and_bad_tamper_fail (__main__.SelfTests.test_missing_marker_and_bad_tamper_fail) ... ok
+test_native_decision_pairing_and_execution_failures (__main__.SelfTests.test_native_decision_pairing_and_execution_failures) ... ok
+test_native_metrics_and_observe_denominators (__main__.SelfTests.test_native_metrics_and_observe_denominators) ... ok
+test_native_seal_missing_or_extra_rejected (__main__.SelfTests.test_native_seal_missing_or_extra_rejected) ... ok
+test_path_escape_and_output_id_fail (__main__.SelfTests.test_path_escape_and_output_id_fail) ... ok
+test_requires_thirty_blocks (__main__.SelfTests.test_requires_thirty_blocks) ... ok
+test_result_exclusive_create_readonly_verify_and_tamper (__main__.SelfTests.test_result_exclusive_create_readonly_verify_and_tamper) ... ok
+test_subgroup_pairing_requires_three_policies (__main__.SelfTests.test_subgroup_pairing_requires_three_policies) ... ok
+test_zero_denominator_is_not_zero (__main__.SelfTests.test_zero_denominator_is_not_zero) ... ok
+test_zero_group_not_added_to_did (__main__.SelfTests.test_zero_group_not_added_to_did) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.143s
+
+OK
+{"self_tests": 22, "passed": true, "formal_data_accessed": false}

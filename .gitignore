@@ -31,4 +31,12 @@ claims_audit.md
 progress.md
 quality_review.md
 outputs/logs/native_render_audit.json
+/formal_runs/
+/approvals/
+/supplemental_results/
+/calibration.json
+/test.json
+!research/
+research/*
+!research/hypotheses.md
 ~$*
