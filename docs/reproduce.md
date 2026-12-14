@@ -1,22 +1,29 @@
 # 复现实验与检查结果
 
+## 从哪里开始
+
+已有检出可跳过 clone 和切换分支。本页假设在仓库根目录运行。仅检查公开结果时止于 B，约束和数据来源见 [实验设计](experiment-design.md) 与 [执行摘要](../evidence/execution/README.md)。记录实验代码的公开提交为 10a9b43，检查历史提交请使用独立克隆。
+
 ## 建立环境
 
 在 Windows PowerShell 使用 Python 3.14.2。正式实现摘要含 Windows 路径分隔符和文件字节。请使用 Git 克隆，不要用编辑器批量转换换行符。把虚拟环境放在仓库外，避免污染文件核对。
 
 ```powershell
-git clone --branch research/formal-v1-20261213 https://github.com/Zhuyyyan/agentic-payment-authorization.git formal-reproduction
+git clone https://github.com/Zhuyyyan/agentic-payment-authorization.git formal-reproduction
 Set-Location formal-reproduction
+# PR #1 合并前执行下一行。合并后改为执行 git switch main，二选一。
+git switch research/formal-v1-20261213
 py -3.14 -m venv ..\formal-env
 $py = (Resolve-Path ..\formal-env\Scripts\python.exe).Path
 & $py --version
-& $py -m pip install -r requirements-lock.txt
+& $py -m pip install --only-binary=:all: -r requirements-lock.txt
+& $py -m pip check
 $plan = 'planning/formal_ecommerce_v1_20261210/formal_plan.json'
 & $py -B verify.py hashes
 & $py -B -m src.simulation.formal_experiment preflight --plan $plan
 ```
 
-逐行运行。任何非零退出码、摘要或版本不一致都应停止。config.json 是 frozen_config 的唯一工作副本。requirements-formal-20261210.txt 为正式实现摘要的一部分。requirements-lock.txt 与之字节相同。种子登记在方案同目录。
+逐行运行。每次调用 Python 后检查 $LASTEXITCODE。任何非零退出码、摘要或版本不一致都应停止。config.json 是 frozen_config 的唯一工作副本。requirements-formal-20261210.txt 为正式实现摘要的一部分。requirements-lock.txt 按本机正式解释器当前安装的包元数据递归展开 Windows x64 运行依赖，共 13 个精确版本。只包含默认运行依赖，不含可选扩展和安装工具。原预检只绑定解释器与三个直接依赖，无法追溯证明历史运行时每个间接包的版本。种子登记在方案同目录。
 
 ## A　单元测试
 
@@ -32,11 +39,13 @@ $plan = 'planning/formal_ecommerce_v1_20261210/formal_plan.json'
 & $py -B verify.py stats
 ```
 
-Smoke 仅在内存生成种子 700001 的 128 笔订单。stats 读取 published，核对校准与测试格点、配对输入，重算 30 块均值、配对区间、风险相近性和 H3/H4 区间。它不生成原始订单。请勿用电子表格另存 64 位种子。
+Smoke 仅在内存生成种子 700001 的 128 笔订单。stats 读取 published，核对校准与测试格点、配对输入，重算 30 块均值、配对区间、风险相近性和 H3/H4 区间。它不生成原始订单，也不会重绘 published 下的图形。请勿用电子表格另存 64 位种子。
 
 ## C　从零独立复现原生流程
 
 仅在新克隆执行。校准与测试各需要至少 2 和 8 GiB 剩余空间。不要复制历史审批或清除种子台账。以下三个入口只转交给 src/simulation/formal_experiment.py。校准按原网格运行，不能根据测试结果重选参数。
+
+读取 [正式配置](../config.json) 和 [种子登记](../planning/formal_ecommerce_v1_20261210/seed_registry.csv)。预检通过不会签发审批。不要在已使用的运行目录上调用入口。
 
 在仓库外手工准备 calibration.json。下列空值必须由实际复现者填写，摘要取本机 preflight，approved 仅在本人批准后置为 true，时间用含时区且不晚于当前的 ISO 8601 时间。
 
@@ -86,3 +95,7 @@ Get-ChildItem published/results/*.csv | ForEach-Object {
 ```
 
 replay.py 只读历史订单，重新执行策略并逐行比对，最后核对 H3/H4 分组。公开仓库不含私有目录。不要把公开统计核对称为重新生成了原始实验。
+
+## 失败处理
+
+如果摘要不符，先确认检出版本与换行符，禁止在验证时更新基准。Python 版本必须精确至 3.14.2。安装依赖后可用 pip check 查看冲突。正式阶段中断时保留现场，检查首次失败和种子占用，不删除 .seed_usage，不更换 run_id 规避保护。路径相关的旧验证命令记录的是当时私有目录的相对位置，不能直接当作公开克隆的输入。
