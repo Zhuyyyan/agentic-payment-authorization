@@ -1,6 +1,6 @@
 # Agentic Payment Authorization · AI 购物代理的支付授权
 
-用户委托 AI 下单，付款前商户却换了。即使金额仍在预算内，代理还能直接付款吗？
+用户委托 AI 下单，付款前商户却换了。即使单笔金额仍未超过用户设定的授权上限，代理还能直接付款吗？
 
 这个 Python 规则引擎把授权拆成两次判断。下单时根据委托范围和风险信号选择动作，付款前再核对订单。实验关心两个问题：能拦下多少越权付款？又有多少合法订单需要用户接手？
 
@@ -42,7 +42,7 @@ flowchart LR
   F --> G[记录决策与原因]
 ```
 
-所有策略均检查预算、币种、商户限制和授权状态。实现见 [授权规则](src/authorization/mandate.py)、[策略](src/authorization/policies.py) 和 [执行器](src/authorization/runtime.py)。M3 对预算占比、商户新颖性、意图偏离、购买速度和环境异常加权。权重由研究者预设，评分只用于选择动作。
+所有策略均检查单笔金额上限、币种、商户限制和授权状态。本轮生成器以整数最小货币单位生成 amount；运行时 `hard_check()` 接受有限的整数或浮点数值，并检查正值与单笔上限，但不强制金额必须为整数。实现见 [授权规则](src/authorization/mandate.py)、[策略](src/authorization/policies.py) 和 [执行器](src/authorization/runtime.py)。M3 对预算占比、商户新颖性、意图偏离、购买速度和环境异常加权。权重由研究者预设，评分只用于选择动作。
 
 [独立校准](published/calibration/selected_thresholds.csv)使用 30 × 1,000 笔订单，在满足 UAER 上限的候选中最大化 LAER。锁定阈值后，另取 30 × 10,000 笔测试订单，包含 211,968 笔合法订单和 88,032 笔未经授权订单。六种策略和两个目标共用订单。按完整种子块配对重抽 2,000 次，随机种子为 `20261210`。[参数、分母与平局规则](docs/experiment-design.md)
 
@@ -65,7 +65,7 @@ $py = (Resolve-Path ..\formal-env\Scripts\python.exe).Path
 & $py -B verify.py stats
 ```
 
-Smoke 在内存中运行 128 笔合成订单。stats 从公开分块表复算统计量和区间。完整复跑请按[复现指南](docs/reproduce.md)在独立目录依次预检、审批、校准、锁定、测试、审计和分组复核。公开的[正式运行摘要](evidence/execution/README.md)对应 `formal_v1_approved_001`，不含私人审批或逐笔日志。
+Smoke 在内存中运行 128 笔合成订单。stats 从公开分块表复算统计量和区间。完整复跑请按[复现指南](docs/reproduce.md)在独立目录依次预检、审批、校准、锁定、测试、审计和分组复核。仓库中的[正式运行摘要](evidence/execution/README.md)是历史运行的公开索引，不是原始控制台日志；128 笔 Smoke 和公开统计复算也不等于重跑正式的 300,000 笔测试。逐笔合成订单、阶段审批材料、私有机器路径与控制台日志未随仓库公开，因此公开材料不能逐笔重建历史正式运行，也不构成对私有原始运行材料的独立鉴证。
 
 ## 结论边界
 
