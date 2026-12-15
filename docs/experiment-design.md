@@ -10,6 +10,8 @@ Synthetic Data。使用 random.Random(seed)，20% 概率抽取潜在违规，类
 
 校准为 30 × 1,000，测试为另一组 30 × 10,000。登记文件是方案冻结时的快照，实际占用取决于本地台账。64 位种子按十进制字符串读取。每块的两项目标和六种策略使用同一输入摘要，360 行策略块对应 300,000 笔独立测试订单。
 
+本轮生成器将 amount 以整数最小货币单位写入合成订单；ELP 的未经授权金额代理按 amount/100 换算。该整数属性属于生成器的数据设定。运行时 `hard_check()` 对 amount、limit、now 和 expires 检查有限数值，并检查 amount、limit 为正值及 amount 不超过单笔 limit；它不强制 amount 必须为整数。本文的 limit 是单笔交易上限，不是跨订单累计预算。
+
 ## 规则与校准
 
 令 A=min(amount/limit,1)，P=novelty，Q=1−consistency，V=velocity，E=environment。[评分函数](../src/authorization/risk.py) 计算 R=0.20A+0.20P+0.25Q+0.20V+0.15E。权重预设，R 不是支付损失概率。
