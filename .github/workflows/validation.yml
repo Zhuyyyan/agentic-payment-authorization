@@ -1,0 +1,68 @@
+name: Validate research package
+
+'on':
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'research/formal-v1-20261213']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      MPLBACKEND: Agg
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14.2'
+          architecture: x64
+      - name: Check workflow digest and Markdown links
+        shell: python
+        run: |
+          import hashlib, posixpath, re, subprocess
+          from pathlib import Path
+          workflow = '.github/workflows/validation.yml'
+          expected, path = Path('.github/ENGINEERING_SHA256SUMS').read_text('ascii').strip().split('  ')
+          if path != workflow or hashlib.sha256(Path(path).read_bytes()).hexdigest() != expected:
+              raise SystemExit('Workflow digest mismatch')
+          files = set(subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')) - {''}
+          count = 0
+          for name in sorted(files):
+              if not name.endswith('.md'):
+                  continue
+              for href in re.findall(r'\]\(([^)]+)\)', Path(name).read_text('utf-8')):
+                  if href.startswith(('https://', 'http://', '#', 'mailto:')):
+                      continue
+                  dst = posixpath.normpath(posixpath.join(posixpath.dirname(name), href.split('#')[0]))
+                  if dst not in files and not any(f.startswith(dst + '/') for f in files):
+                      raise SystemExit(f'{name}: missing {href}')
+                  count += 1
+          print(f'Workflow SHA256 OK, {count} local links OK')
+      - name: Install locked runtime
+        run: 'python -B -m pip install --only-binary=:all: -r requirements-lock.txt'
+      - run: python -B -m pip check
+      - name: Check frozen manifest
+        run: python -B verify.py hashes
+      - name: Read-only preflight
+        run: python -B -m src.simulation.formal_experiment preflight --plan planning/formal_ecommerce_v1_20261210/formal_plan.json
+      - name: Unit tests with isolated fixtures
+        run: python -B -m unittest discover -s tests -v
+      - name: H3 and H4 fixture checks
+        run: python -B supplemental_analysis/h3_h4_v1/postprocess.py self-test
+      - name: In-memory smoke check
+        run: python -B verify.py smoke
+      - name: Recheck published statistics
+        run: python -B verify.py stats
+      - name: Detect changes to tracked inputs and outputs
+        run: git diff --exit-code HEAD -- .
