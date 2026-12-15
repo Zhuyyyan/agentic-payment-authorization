@@ -2,7 +2,7 @@
 
 ## 适用版本与复现层次
 
-本指南面向 PR #1 合并后的默认分支 main。正式发布后，教师从仓库主页执行 git clone 即可获得本指南对应版本，不需要手动切换研究分支。PR 合并前，这些改动只存在于 PR 预览分支，默认 main 仍可能显示旧版首页。
+从默认分支 `main` 新克隆。公开基准为 `formal_v1_approved_001`，下文的 `replica_001` 是独立运行标识。两者共用正式方案和种子登记，各自保存审批、输出和封存记录。
 
 本项目区分两种复现层次：
 
@@ -21,6 +21,7 @@ GitHub Actions 工作流会在配置的 push、pull request 或手动触发事�
 ```powershell
 git clone https://github.com/Zhuyyyan/agentic-payment-authorization.git formal-reproduction
 Set-Location formal-reproduction
+py -3.14 --version  # 确认输出 Python 3.14.2 后继续
 py -3.14 -m venv ..\formal-env
 $py = (Resolve-Path ..\formal-env\Scripts\python.exe).Path
 & $py --version
@@ -66,11 +67,15 @@ $id = 'replica_001'
 & $py -B calibration.py --plan $plan --run-id $id --approval ../calibration.json
 $run = "formal_runs/$id"
 $lock = (Get-FileHash "$run/calibration/selection_lock.json" -Algorithm SHA256).Hash.ToLowerInvariant()
-Compare-Object (Get-Content published/calibration/selected_thresholds.csv) (Get-Content "$run/calibration/selected_thresholds.csv")
+$csv = @(Get-ChildItem published/calibration/*.csv)
+if ($csv.Count -ne 4) { throw 'Expected four calibration tables' }
+$csv | ForEach-Object {
+  if ((Get-FileHash $_.FullName).Hash -ne (Get-FileHash "$run/calibration/$($_.Name)" -ErrorAction Stop).Hash) { throw $_.Name }
+}
 $lock
 ```
 
-核对校准退出码、输出摘要与四个操作点。Compare-Object 应无差异。独立准备 ../test.json，沿用相同运行标识和三个摘要，stage 改为 test，增加 selection_lock_sha256（值为上述审核后的 $lock），由本人重新审批、填写时间。文件声明不提供数字签名。
+核对校准退出码、输出摘要与四个操作点。四张校准表须逐份匹配，包括 selected_thresholds.csv 中的四个阈值选择结果。独立准备 ../test.json，沿用相同运行标识和三个摘要，stage 改为 test，增加 selection_lock_sha256（值为上述审核后的 $lock），由本人重新审批、填写时间。文件声明不提供数字签名。
 
 ```powershell
 & $py -B formal_test.py --plan $plan --run-id $id --approval ../test.json --selection-lock-sha256 $lock
@@ -80,8 +85,10 @@ $lock
 
 ```powershell
 & $py -B audit.py --plan $plan --run-id $id
-Get-ChildItem published/results/*.csv | ForEach-Object {
-  if ((Get-FileHash $_.FullName).Hash -ne (Get-FileHash "$run/results/$($_.Name)").Hash) { throw $_.Name }
+$results = @(Get-ChildItem published/results/*.csv)
+if ($results.Count -ne 6) { throw 'Expected six test tables' }
+$results | ForEach-Object {
+  if ((Get-FileHash $_.FullName).Hash -ne (Get-FileHash "$run/results/$($_.Name)" -ErrorAction Stop).Hash) { throw $_.Name }
 }
 ```
 

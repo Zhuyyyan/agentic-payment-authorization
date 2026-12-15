@@ -2,6 +2,8 @@
 
 [正式方案](../planning/formal_ecommerce_v1_20261210/formal_plan.json) · [种子登记](../planning/formal_ecommerce_v1_20261210/seed_registry.csv) · [参数](../config.json) · [分组协议](../supplemental_analysis/h3_h4_v1/protocol.md)
 
+公开运行 `formal_v1_approved_001` 使用 Windows x64 和 Python 3.14.2。环境锁、命令与独立目录约定见[复现指南](reproduce.md)。锁定点见[校准表](../published/calibration/selected_thresholds.csv)，假设检验及区间见[结果索引](results.md)。
+
 ## 样本与标签
 
 Synthetic Data。使用 random.Random(seed)，20% 概率抽取潜在违规，类型为商户替换、重复购买、意图偏离。按情景中心加入标准差 0.18 的噪声，截断至 [0,1]。正常订单也可能出现高风险信号。随后分别以 6% 概率注入硬约束异常和执行前变更。事件可能重叠，不能相加作为最终违规率。
@@ -34,7 +36,7 @@ M3 按 t/2、t、0.70 依次切分自动执行、观察执行、升级、拒绝�
 
 [metrics.py](../src/simulation/metrics.py) 在每块分别统计 N、N_legitimate、N_unauthorized 和 N_legitimate_escalated。UAER 分母为未经授权数。LAER、LER、FDR 分母为合法数，分别衡量执行、升级、拒绝。ER、OBS、AC 均以 N 为分母。ELP 三项分别为未经授权且已执行的金额和除以100、合法拒绝数乘10、升级数乘1，再各除以 N。仅解释为模拟损失代理。
 
-先算每块比率或配对差，再对 30 块等权。正式 interval 使用 NumPy default_rng(20261210) 有放回重抽 2,000 组完整块，取均值的 2.5% 和 97.5% 线性分位数。合并比率仅补充。H2 主端点为 5% 目标的 M3−M2_full LAER 差，解释以 UAER 差的点值和整个区间均位于 ±1 个百分点为前提。H3/H4 为探索性，零分母标记不可估计，不删块或填零。区间未做多重比较校正，条件于生成机制和锁定操作点。
+先算每块比率或配对差，再对 30 块等权。配对区间 使用 NumPy default_rng(20261210) 有放回重抽 2,000 组完整块，取均值的 2.5% 和 97.5% 线性分位数。合并比率仅补充。H2 主端点为 5% 目标的 M3−M2_full LAER 差，解释以 UAER 差的点值和整个区间均位于 ±1 个百分点为前提。H3/H4 为探索性，零分母标记不可估计，不删块或填零。区间未做多重比较校正，条件于生成机制和锁定操作点。
 
 
 ## 结果解释与证据边界
@@ -55,6 +57,8 @@ M2_full 与 M3 使用相同的五项风险输入，并共用执行前完整性�
 H3 的信号数量分组是探索性分组。M2 与 M3 的信息输入、完整性门及处置映射并非完全相同，因此组间差异不能识别信号数量对加权评分效果的因果作用。
 
 H4 是预设字段篡改场景下的工程功能验证。在原始快照可信、摘要覆盖关键字段且执行端核验不可绕过的前提下，完整性门应阻止被修改的订单继续执行。该结果不代表系统能够识别未知攻击，也不替代对变化后交易是否仍符合用户意图的重新授权判断。
+
+当前 [digest](../src/authorization/audit.py) 未覆盖 `now`，但 [hard_check](../src/authorization/mandate.py) 依赖该字段判断过期。时间来源仍需独立验证。
 
 ### 外部有效性
 
