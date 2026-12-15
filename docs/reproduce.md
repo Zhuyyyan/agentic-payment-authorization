@@ -1,8 +1,15 @@
 # 复现实验与检查结果
 
-## 从哪里开始
+## 适用版本与复现层次
 
-已有检出可跳过 clone 和切换分支。本页假设在仓库根目录运行。仅检查公开结果时止于 B，约束和数据来源见 [实验设计](experiment-design.md) 与 [执行摘要](../evidence/execution/README.md)。记录实验代码的公开提交为 10a9b43，检查历史提交请使用独立克隆。
+本指南面向 PR #1 合并后的默认分支 main。正式发布后，教师从仓库主页执行 git clone 即可获得本指南对应版本，不需要手动切换研究分支。PR 合并前，这些改动只存在于 PR 预览分支，默认 main 仍可能显示旧版首页。
+
+本项目区分两种复现层次：
+
+- **A/B 快速验证**：核验冻结文件、运行测试、执行 128 笔 Smoke，并复算已发布的公开统计。该路径不会重新生成 30 万笔正式测试订单。
+- **C/D 独立重跑**：在新工作区、人工审批和足够磁盘空间下，重新执行校准、测试、审计及 H3/H4 分组。该路径会生成新的合成数据，必须由执行者单独批准。
+
+仅检查公开结果时止于 B。约束和数据来源见 [实验设计](experiment-design.md) 与 [执行摘要](../evidence/execution/README.md)。本页所有命令均假设从仓库根目录运行。
 
 ## 建立环境
 
@@ -11,8 +18,6 @@
 ```powershell
 git clone https://github.com/Zhuyyyan/agentic-payment-authorization.git formal-reproduction
 Set-Location formal-reproduction
-# PR #1 合并前执行下一行。合并后改为执行 git switch main，二选一。
-git switch research/formal-v1-20261213
 py -3.14 -m venv ..\formal-env
 $py = (Resolve-Path ..\formal-env\Scripts\python.exe).Path
 & $py --version
@@ -23,7 +28,7 @@ $plan = 'planning/formal_ecommerce_v1_20261210/formal_plan.json'
 & $py -B -m src.simulation.formal_experiment preflight --plan $plan
 ```
 
-逐行运行。每次调用 Python 后检查 $LASTEXITCODE。任何非零退出码、摘要或版本不一致都应停止。config.json 是 frozen_config 的唯一工作副本。requirements-formal-20261210.txt 为正式实现摘要的一部分。requirements-lock.txt 按本机正式解释器当前安装的包元数据递归展开 Windows x64 运行依赖，共 13 个精确版本。只包含默认运行依赖，不含可选扩展和安装工具。原预检只绑定解释器与三个直接依赖，无法追溯证明历史运行时每个间接包的版本。种子登记在方案同目录。
+逐行运行。每次调用 Python 后检查 $LASTEXITCODE。任何非零退出码、摘要或版本不一致都应停止。预检是只读检查，不签发审批；输出中的 approval_required=true、data_generation_authorized=false 表示正式数据生成仍需执行者另行准备并批准对应阶段的审批文件。不得复制历史审批文件。config.json 是 frozen_config 的唯一工作副本。requirements-formal-20261210.txt 为正式实现摘要的一部分。requirements-lock.txt 按本机正式解释器当前安装的包元数据递归展开 Windows x64 运行依赖，共 13 个精确版本。只包含默认运行依赖，不含可选扩展和安装工具。原预检只绑定解释器与三个直接依赖，无法追溯证明历史运行时每个间接包的版本。种子登记在方案同目录。
 
 ## A　单元测试
 
