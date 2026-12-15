@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "analysis_id": "h3_h4_v1",
+  "review_status": "pending_human_review",
+  "manual_review_required": true,
+  "run_id": "formal_v1_approved_001",
+  "protocol_sha256": "578bbb4c1de84c31bebc7e3026e691098f31998fc805aa36efbc0ac111beb6f9",
+  "postprocess_sha256": "fd6af410707087bc6e19a278fc2da2fc8bbf7d1f623839626c6869b9c4cfe954",
+  "hypotheses_sha256": "3463b0b71bc93debb265619a417e1783f018a71263e0f7a0acf7aa7932fe007d",
+  "formal_plan_sha256": "afba56819b5fb7641b090440b9288b62bcafda950073b052f9ab269e06729273",
+  "selection_lock_sha256": "dfd5911e0b8dd40e2e34a5002c0beb1cdad95d0ab4927d05500fe3dc7c2b24a3",
+  "implementation_sha256": "c954594137584fc876aedfb3c0914c88dfc70df9aad6722a1fb41c043e498c6d",
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.9"
+  },
+  "environment_sha256": "3f4dfbb0c326cb83b7a925c19a8c957a064b5ee6b33ebafbbda629a76e878d57",
+  "statistics": {
+    "blocks": 30,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261210,
+    "confidence": 0.95,
+    "aggregation": "equal_weight_seed_mean",
+    "interval": "percentile_linear",
+    "zero_denominator": "NOT_ESTIMABLE_no_drop"
+  },
+  "h3_risk_cutoff": 0.6,
+  "h3_policies": [
+    "M3",
+    "M2"
+  ],
+  "h4_primary_scope": "after.changed is True and before.legitimate is True",
+  "h4_sensitivity_scopes": [
+    "all_tampered",
+    "preexisting_unauthorized"
+  ],
+  "calibration_context": {
+    "observed_counts": {
+      "orders": 30000,
+      "tampered": 1800,
+      "before_legitimate": 1361,
+      "preexisting_unauthorized": 439
+    },
+    "is_test_quota": false,
+    "included_in_test_estimator": false
+  },
+  "fixture_checks": {
+    "self_tests": 22,
+    "status": "PASS",
+    "native_statistics_csv_compatibility": "PASS",
+    "syntax": "PASS",
+    "forbidden_imports_and_stage_calls": "PASS",
+    "independent_static_review": "PASS"
+  },
+  "formal_test_input_execution": "NOT VERIFIED",
+  "test_approval_created": false,
+  "formal_stages_executed": false
+}

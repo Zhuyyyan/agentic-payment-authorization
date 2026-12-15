@@ -1,0 +1,7 @@
+{
+  "command": "python -X utf8 -B replica_groups.py ../../formal_runs/formal_v1_approved_001",
+  "exit": 0,
+  "seconds": 23.845,
+  "output": "groups.log",
+  "sha256": "3641f1fc35427b20fff9f719119f235229f60197e129d48e2f4e6eeaac92ad6d"
+}

@@ -1,0 +1,101 @@
+h34/h3_per_seed 60 PASS
+h34/h4_per_seed 180 PASS
+h34/summary 8 PASS
+[
+  {
+    "hypothesis": "H3",
+    "target": 0.05,
+    "scope": "single_vs_multiple",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": 0.18577803023540926,
+    "lo": 0.1795505678998863,
+    "hi": 0.19177193068296652,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.05,
+    "scope": "primary",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.8573315865848816,
+    "lo": -0.862935663126434,
+    "hi": -0.8517979033919895,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.05,
+    "scope": "all_tampered",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.6553876392300709,
+    "lo": -0.6607114063658269,
+    "hi": -0.6496549998461901,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.05,
+    "scope": "preexisting_unauthorized",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.040659704509655746,
+    "lo": -0.04635152255855795,
+    "hi": -0.03531415441850734,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H3",
+    "target": 0.1,
+    "scope": "single_vs_multiple",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": 0.08337015809868902,
+    "lo": 0.07682673550122601,
+    "hi": 0.08993511565593625,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.1,
+    "scope": "primary",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.9249044842205041,
+    "lo": -0.9286537298012457,
+    "hi": -0.9210889365531262,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.1,
+    "scope": "all_tampered",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.7224311832888243,
+    "lo": -0.727182075094645,
+    "hi": -0.7176326360944411,
+    "blocks": 30,
+    "valid_blocks": 30
+  },
+  {
+    "hypothesis": "H4",
+    "target": 0.1,
+    "scope": "preexisting_unauthorized",
+    "role": "exploratory",
+    "status": "OK",
+    "mean": -0.10567891517234523,
+    "lo": -0.11306609659769092,
+    "hi": -0.09882034725245528,
+    "blocks": 30,
+    "valid_blocks": 30
+  }
+]

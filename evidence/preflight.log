@@ -1,0 +1,37 @@
+{
+  "static_checks_passed": true,
+  "plan_sha256": "afba56819b5fb7641b090440b9288b62bcafda950073b052f9ab269e06729273",
+  "config_sha256": "d4beccdce9f2c893a54d2bbec90a7bcf22b2c5a3caa065051caf824d84cde6ca",
+  "implementation_sha256": "c954594137584fc876aedfb3c0914c88dfc70df9aad6722a1fb41c043e498c6d",
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.9"
+  },
+  "environment_sha256": "3f4dfbb0c326cb83b7a925c19a8c957a064b5ee6b33ebafbbda629a76e878d57",
+  "seed_registry_sha256": "088b21f6307b6b365abc55e1ab9d5cc0d047b4b98f99bb5737185e4b9515fa65",
+  "free_bytes": 41416015872,
+  "fixture": false,
+  "trusted_security_sha256": {
+    "seed_audit.json": "dc0a14ae971c245fe4d537c7623acad3380ddec8bb80309998e731db9f31d211",
+    "frozen_code_hashes.json": "94ce97eca7ef9dd9ecb19cc51c65049bfca3e4e6d65897306088e15248957e17"
+  },
+  "frozen_source_key_count": 21,
+  "trusted_security_verified": true,
+  "calibration_seeds": 30,
+  "test_seeds": 30,
+  "stage": "preflight",
+  "required_free_bytes": 0,
+  "claimed_seed_counts": {
+    "calibration": 0,
+    "test": 0
+  },
+  "disk_budgets": {
+    "calibrate": 2147483648,
+    "test": 8589934592,
+    "audit": 0
+  },
+  "approval_required": true,
+  "data_generation_authorized": false
+}

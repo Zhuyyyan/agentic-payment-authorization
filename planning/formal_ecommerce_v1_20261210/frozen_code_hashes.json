@@ -1,0 +1,23 @@
+{
+  "src\\main.py": "8348279d38aaaf552d7d4ca8d00b1a8372259392847499a639761603c2246a99",
+  "src\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src\\authorization\\audit.py": "18341c027671a8801201117082b4f3f3d70816b3192e711ed6991d864cb86343",
+  "src\\authorization\\mandate.py": "57b61a7c8076912c0bfb4203484b5588d01fe19c7df6b7153b2360192b308f70",
+  "src\\authorization\\policies.py": "23d576074487b1a78d208837d7d60550e3517b43c306529e71f646fb62d52439",
+  "src\\authorization\\risk.py": "53f619f9858d031da64e906fe1896fbc6fc78cb27c50af67bd33fe4080432973",
+  "src\\authorization\\runtime.py": "ef0df51fa7538ae6aab0e4eac63de26a85d0efb1adf0b776b91c2a064e5652c2",
+  "src\\authorization\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "src\\simulation\\experiments.py": "33514633fcc04134988762bc49cc1a38bdd3c09b1d35d1ba9da590e50ead7098",
+  "src\\simulation\\generator.py": "fef15be88a30de13afdd8c66a21dc184433451ae2a20bd6e0951e356ed853ff0",
+  "src\\simulation\\matched_review.py": "8e78596c752542d5441504bdaaf00e9a3e70ea2dd48c81980268fe0a395f8c27",
+  "src\\simulation\\metrics.py": "42fbbeda684e7e4e028f3d9cf0928c07102fb9d7adf91cf8a9554e98cecdfa3b",
+  "src\\simulation\\robustness.py": "95f9bb9e4eb1c3a09c4bd98251daeb96c2a95e444362b95317c61ebdfb53e210",
+  "src\\simulation\\sensitivity.py": "34e131850001cf2d666605cae49d14a6c3d4a4269312cfd853e32096e03e35c7",
+  "src\\simulation\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "tests\\test_ecommerce.py": "fd1b1abbdd46db36d42135307bcc8f685acedd746f2fa711ed782e067620ac6d",
+  "tests\\test_invariants.py": "3d4ae21ea38a84b1ca23e7e27f3dc586c7b9c365a02a8dcaba2a02dd91580b26",
+  "tests\\test_mandate.py": "f898a8f5aeab48235cb061f57e14e98b9ab8b3e7a0d757c9657fe255c0619f07",
+  "tests\\test_metric_review.py": "7917168d97c99f2b27686c234bd992da06c0787e9f08fed17cce7ddd9b1cd161",
+  "tests\\test_policies.py": "27bf9d3ea8b7f9f32a340fff02e72ad5c589112b1a89d1a6137f84e971310453",
+  "tests\\test_runtime.py": "ea1a2d063438938d791e1877c69c0c6dbbda171b78906c37212ce6753d162ed8"
+}
